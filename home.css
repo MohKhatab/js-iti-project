@@ -1,0 +1,165 @@
+
+div h1{
+    color: var(--text-800)
+}
+
+body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+  padding-inline: 80px;
+  margin: 32px 0px;
+  background-color: var(--background-50);
+  padding-top: 80px;
+}
+
+img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+
+body > div {
+    cursor: pointer;
+}
+
+div {
+  border-radius: 16px;
+  background-color: var(--background-100);
+  overflow: hidden;
+}
+
+div > div {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+div > div > p {
+    color: var(--primary-500);
+    font-weight: 500;
+    display: flex;
+    gap: 4px
+}
+
+.chip-container {
+    margin-top: 8px;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+span {
+    background-color: var(--primary-200);
+    color: var(--primary-600);
+    font-size: 0.75rem;
+    width: fit-content;
+    border-radius: 100px;
+    font-weight: 500;
+    padding: 8px 8px;
+}
+
+#loading {
+    column-span: all;
+    text-align: center;
+    animation: spin infinite linear 2s;
+    color: var(--primary-500);
+    font-size: 3rem;
+}
+
+nav {
+    position: fixed;
+    padding: 24px 0px;
+    top: 0;
+    left: 0;
+    background-color: var(--background-100);
+    border-bottom: 4px solid var(--background-300);
+    width: 100%;
+}
+
+nav > div {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 0;
+    margin-inline: 80px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+ul li a {
+    text-decoration: none;
+    color: var(--text-800)
+}
+
+ul li a:hover{
+    text-decoration: underline;
+}
+
+#nav-button {
+    display: none;
+    border: 0;
+    background-color: transparent;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--primary-500)
+}
+
+@keyframes spin {
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#side-menu {
+    display: none;
+    position: fixed;
+    z-index: 5;
+    height: 100dvh;
+    width: 100%;
+    background-color: #1606046b;
+    right: 0;
+    top: 0;
+}
+
+#side-menu > div {
+    margin-left: auto;
+    width: 300px;
+    height: 100dvh;
+    background-color: var(--background-100);
+}
+
+@media (max-width: 1028px){
+    body{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        grid-template-columns: 1fr;
+        padding-inline: 24px;
+    }
+
+    #nav-button{
+        margin-left: auto;
+        display: block;
+    }
+
+    nav > div {
+        margin-inline: 24px;
+    }
+
+    ul {
+        display: none;
+    }
+}

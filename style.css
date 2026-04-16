@@ -1,0 +1,186 @@
+:root {
+  --text-50: #fcebe9;
+  --text-100: #f8d8d3;
+  --text-200: #f1b1a7;
+  --text-300: #ea8a7b;
+  --text-400: #e3624f;
+  --text-500: #dd3b22;
+  --text-600: #b02f1c;
+  --text-700: #842415;
+  --text-800: #58180e;
+  --text-900: #2c0c07;
+  --text-950: #160603;
+
+  --background-50: #fbebe9;
+  --background-100: #f8d7d3;
+  --background-200: #f0afa8;
+  --background-300: #e9877c;
+  --background-400: #e15f51;
+  --background-500: #da3725;
+  --background-600: #ae2c1e;
+  --background-700: #832116;
+  --background-800: #57160f;
+  --background-900: #2c0b07;
+  --background-950: #160604;
+
+  --primary-50: #f9edeb;
+  --primary-100: #f3dbd8;
+  --primary-200: #e8b7b0;
+  --primary-300: #dc9389;
+  --primary-400: #d06f62;
+  --primary-500: #c44b3b;
+  --primary-600: #9d3c2f;
+  --primary-700: #762d23;
+  --primary-800: #4f1e17;
+  --primary-900: #270f0c;
+  --primary-950: #140706;
+
+  --secondary-50: #fcf5e9;
+  --secondary-100: #f9ebd2;
+  --secondary-200: #f2d6a6;
+  --secondary-300: #ecc279;
+  --secondary-400: #e6ad4c;
+  --secondary-500: #df9920;
+  --secondary-600: #b37a19;
+  --secondary-700: #865c13;
+  --secondary-800: #593d0d;
+  --secondary-900: #2d1f06;
+  --secondary-950: #160f03;
+
+  --accent-50: #fcf9e9;
+  --accent-100: #f8f2d3;
+  --accent-200: #f2e5a6;
+  --accent-300: #ebd87a;
+  --accent-400: #e4cb4e;
+  --accent-500: #debe21;
+  --accent-600: #b1981b;
+  --accent-700: #857214;
+  --accent-800: #594c0d;
+  --accent-900: #2c2607;
+  --accent-950: #161303;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font-family: Poppins;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
